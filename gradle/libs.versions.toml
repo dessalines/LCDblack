@@ -1,6 +1,6 @@
 [versions]
 agp = "9.5.3"
-kotlin = "2.0.21"
+kotlin = "2.5.0"
 playServicesWearable = "20.0.1"
 
 [libraries]
